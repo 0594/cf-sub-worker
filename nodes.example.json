@@ -1,0 +1,10 @@
+[
+  {
+    "name": "示例节点",
+    "type": "vless-reality",
+    "raw": "vless://00000000-0000-0000-0000-000000000000@203.0.113.10:443?encryption=none&security=reality&sni=www.example.com&fp=chrome&pbk=EXAMPLE_PUBLIC_KEY_REPLACE_ME&sid=0123456789abcdef&type=tcp&flow=xtls-rprx-vision#demo",
+    "address": "203.0.113.10",
+    "port": 443,
+    "enabled": false
+  }
+]

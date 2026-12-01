@@ -1,0 +1,9 @@
+# 真实配置与数据：含 Token、密码哈希、节点密钥，切勿提交
+deploy.config.json
+config.json
+nodes.json
+*-backup-*.json
+
+# Python
+__pycache__/
+*.pyc

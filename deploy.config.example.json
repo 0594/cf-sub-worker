@@ -1,0 +1,9 @@
+{
+  "host": "sub.example.com",
+  "workerName": "vps-sub",
+  "accountId": "",
+  "kvNamespaceId": "",
+  "apiToken": "",
+  "apiTokenFile": "",
+  "compatibilityDate": "2024-11-01"
+}
